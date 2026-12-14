@@ -1,5 +1,5 @@
-#ude <iostream>
-using ninclamespace std;
+#include <iostream>
+using namespace std;
 int main(){
 cout<<"calculadora básica programada en c++" <<endl;
 int numero1;
